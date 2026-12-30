@@ -1,5 +1,13 @@
 # xVAULT Kodi Repository
 
+Repository 1.0.4 wechselt von mojomedia1812.github.io/repo/ zu xvault.repowork.de. Falls Kodi das Update nicht automatisch übernimmt, installiere das aktuelle Repository-ZIP und aktualisiere danach das Video-Add-on. Ältere xVAULT-Versionen können beim Start die alte Repository-Konfiguration wiederherstellen.
+
+[Aktuelles Repository-ZIP](https://xvault.repowork.de/repository.xvault.zip) · [Aktuelles Projekt](https://github.com/mojomedia1812/xVAULT)
+
+## Historischer Stand
+
+Die alte Adresse liefert nur das Repository-Update. Das frühere Buildskript ist nicht für die Veröffentlichung des Migrationspakets vorgesehen.
+
 Dieses Repository enthält das Kodi-Video-Add-on `plugin.video.xvault`, das
 Repository-Add-on `repository.xvault` und ein PowerShell-Buildskript.
 
